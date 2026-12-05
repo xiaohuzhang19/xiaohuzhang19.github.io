@@ -7,7 +7,6 @@ headerImage: true
 tags:
   - research
   - published-paper
-star: true
 category: blog
 author: Xiaohu Zhang
 description: Unwrapping the black box of the Black–Litterman model
