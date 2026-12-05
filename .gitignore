@@ -1,7 +1,5 @@
 # macOS
 .DS_Store
 
-# Jekyll
-.jekyll-cache/
-.sass-cache/
-.jekyll-metadata
+# Build output (GitHub Pages builds the site itself)
+_site/
