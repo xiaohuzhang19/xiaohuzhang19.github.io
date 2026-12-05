@@ -60,6 +60,9 @@ projects: true
 about: true
 blog: true
 
+# referral links page (refer.md)
+refer: true
+
 # do you want to show the "read time" of the posts?
 read-time: true
 
